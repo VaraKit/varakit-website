@@ -2,6 +2,10 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Script from "next/script";
+import { Toaster } from "react-hot-toast";
+import { CookieConsent } from "@/components/common/cookie-consent";
+import { Header } from "@/components/common/header-component";
+import { Footer } from "@/components/common/footer-component";
 
 const GA_MEASUREMENT_ID = "G-YZ3FRKJQBV";
 const CLARITY_PROJECT_ID = "v0004rhmwh";
@@ -82,10 +86,12 @@ export default function RootLayout({
           })(window, document, "clarity", "script", "${CLARITY_PROJECT_ID}");
         `}
       </Script>
-      <body className="min-h-full flex flex-col">
+      <body className="min-h-screen bg-linear-to-br from-slate-950 via-purple-950 to-slate-950">
+        <Header />
         <Toaster position="top-right" />
         {children}
         <CookieConsent />
+        <Footer />
       </body>
     </html>
   );
