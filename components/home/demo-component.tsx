@@ -22,28 +22,27 @@ export function Demo() {
                     <div className="space-y-6">
                         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-linear-to-r from-cyan-500/10 to-purple-500/10 border border-cyan-500/30 backdrop-blur-sm">
                             <Sparkles className="w-4 h-4 text-cyan-400" />
-                            <span className="text-cyan-300 text-sm">Watch It Live</span>
+                            <span className="text-cyan-300 text-sm">See It In Action</span>
                         </div>
 
                         <h2 className="text-white text-4xl md:text-5xl">
-                            See VaraKit{" "}
+                            See How the Website Builder{" "}
                             <span className="bg-linear-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
-                                In Action
+                                Process Works
                             </span>
                         </h2>
 
                         <p className="text-slate-300 text-lg md:text-xl">
-                            Watch how easy it is to create a professional website with VaraKit's AI.
-                            From initial conversation to a fully-functional site in minutes.
+                            See how a professional website comes together with VaraKit—from your brand card, to conversation, to a fully built site in minutes.
                         </p>
 
                         <ul className="space-y-3">
                             {[
-                                "Real-time AI website generation",
-                                "No coding or design skills required",
-                                "Customizable to match your brand",
-                                "Mobile-responsive designs",
-                                "SEO-optimized from the start"
+                                "Start with your brand card and vision",
+                                "Shape your website through conversation",
+                                "See updates happen in real time",
+                                "Designed to support your growth from the start",
+                                "Launch when you're ready"
                             ].map((item, idx) => (
                                 <li key={idx} className="flex items-center gap-3 text-slate-300">
                                     <div className="w-6 h-6 rounded-full bg-linear-to-br from-cyan-500 to-purple-600 flex items-center justify-center shrink-0">
@@ -61,7 +60,7 @@ export function Demo() {
                                 size="lg"
                                 className="bg-linear-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white border-0 shadow-lg shadow-purple-500/50 text-lg"
                             >
-                                Get Started Free
+                                Start Building
                             </Button>
                         </Link>
                     </div>

@@ -21,19 +21,20 @@ export function WebBuilderSection() {
                         <div>
                             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-linear-to-r from-emerald-500/10 to-cyan-500/10 border border-emerald-500/30 backdrop-blur-sm mb-4">
                                 <Check className="w-4 h-4 text-emerald-400" />
-                                <span className="text-emerald-300 text-sm">Now Live</span>
+                                <span className="text-emerald-300 text-sm">Phase 1 : Website Builder</span>
                             </div>
 
+                            
+
                             <h2 className="mb-4 text-4xl md:text-5xl">
-                                AI Website Builder:{" "}
+                            Build Your Website, 
                                 <span className="bg-linear-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
-                                    Chat Your Site Into Reality
+                                    Just by Describing It
                                 </span>
                             </h2>
 
                             <p className="text-lg text-slate-300">
-                                Simply tell our AI what you want, and watch your website come to life in real-time.
-                                No coding, no templates, just pure creative freedom.
+                                Fill out your brand card with your branding, target audience, and goals. Then shape your website through conversation, make updates instantly, and launch when you're ready—connect your domain or purchase one and go live. No Coding, no templates, <b>just pure creative freedom.</b>
                             </p>
                         </div>
 

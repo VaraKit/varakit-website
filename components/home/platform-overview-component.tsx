@@ -10,10 +10,10 @@ export function PlatformOverview({ onGetStarted }: PlatformOverviewProps = {}) {
     const services = [
         {
             icon: Globe,
-            title: "AI Web Builder",
+            title: "Website Builder",
             status: "Live Now",
             statusColor: "from-emerald-500 to-green-600",
-            description: "Create stunning, professional websites in minutes with AI-powered design and content generation",
+            description: "Create a professional website built around your brand, designed to launch quickly and grow with your business.",
             features: ["Chat-based builder", "Point & edit", "Mobile responsive", "SEO optimized"],
             href: "/ai-web-builder"
         },
@@ -22,16 +22,16 @@ export function PlatformOverview({ onGetStarted }: PlatformOverviewProps = {}) {
             title: "Social Media Management",
             status: "Coming Soon",
             statusColor: "from-cyan-500 to-blue-600",
-            description: "Automate your social media presence across all platforms with AI-generated content and scheduling",
-            features: ["Auto-posting", "Content calendar", "AI captions", "Analytics"],
+            description: "Plan, Create, and manage your content in one place, with tools designed to keep your brand consistent, active, and up-to-date with all marketing trends",
+            features: ["Strategy based around your brand and goals", "Auto-Posting", "Content Calendar", "Keyword Captions", "Analytics"],
             href: "/social-media"
         },
         {
             icon: TrendingUp,
-            title: "SEO Automation",
+            title: "SEO",
             status: "Coming Soon",
             statusColor: "from-purple-500 to-pink-600",
-            description: "Boost your search rankings with automated SEO optimization and keyword targeting",
+            description: "Improve your visibility and help the right customers find your business through structured, ongoing improvements.",
             features: ["Keyword research", "On-page SEO", "Backlink tracking", "SERP monitoring"],
             href: "/seo"
         },
@@ -40,17 +40,17 @@ export function PlatformOverview({ onGetStarted }: PlatformOverviewProps = {}) {
             title: "CRM & Lead Management",
             status: "Coming Soon",
             statusColor: "from-orange-500 to-red-600",
-            description: "Manage customer relationships and nurture leads with intelligent automation",
-            features: ["Contact management", "Pipeline tracking", "Email sequences", "Lead scoring"],
+            description: "Organize your leads, track conversations, and build stronger relationships with your customers over time.",
+            features: ["Contact and lead tracking", "Organized pipelines", "Follow-ups and communication history", "Lead insights and activity tracking"],
             href: "/crm"
         },
         {
             icon: BarChart3,
-            title: "SEM & Advertising",
+            title: "Advertising & Campaigns",
             status: "Coming Soon",
             statusColor: "from-indigo-500 to-purple-600",
-            description: "Optimize your ad campaigns across Google, Facebook, and other platforms with AI",
-            features: ["Campaign management", "A/B testing", "Budget optimization", "ROI tracking"],
+            description: "Plan, launch, and manage campaigns designed to reach the right audience and drive real results.",
+            features: ["Campaign planning and management", "Audience targeting", "Performance tracking", "Budget and spend insights"],
             href: "/sem"
         },
         {
@@ -58,8 +58,8 @@ export function PlatformOverview({ onGetStarted }: PlatformOverviewProps = {}) {
             title: "Reputation Management",
             status: "Coming Soon",
             statusColor: "from-pink-500 to-rose-600",
-            description: "Monitor and manage your online reputation with automated review responses",
-            features: ["Review monitoring", "AI responses", "Sentiment analysis", "Brand alerts"],
+            description: "Monitor and strengthen how your business is seen online, from reviews to overall brand perception all in one place.",
+            features: ["Review monitoring", "Customer feedback tracking", "Brand sentiment insights", "Alerts and activity updates"],
             href: "/reputation"
         }
     ];
@@ -82,14 +82,15 @@ export function PlatformOverview({ onGetStarted }: PlatformOverviewProps = {}) {
                     </div>
 
                     <h2 className="text-white text-4xl md:text-5xl">
-                        Everything You Need to{" "}
+                    One Platform.{" "}
                         <span className="bg-linear-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
-                            Dominate Online
+                        Built for Your Business to Grow.
                         </span>
                     </h2>
 
                     <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto">
-                        VaraKit is building the most comprehensive AI marketing platform. Start with our AI Web Builder and get ready for a complete ecosystem of intelligent marketing tools.
+                    VaraKit was built for business owners to take full control of their brand, creatives, and marketing—with the support to guide them every step of the way. Start with our Web Builder today.
+
                     </p>
                 </div>
 
@@ -138,7 +139,7 @@ export function PlatformOverview({ onGetStarted }: PlatformOverviewProps = {}) {
                                         size="sm"
                                         className="w-full bg-linear-to-r from-emerald-500 to-green-600 hover:from-emerald-600 hover:to-green-700 text-white border-0 shadow-md"
                                     >
-                                        Try It Now →
+                                        Try It Now Free →
                                     </Button>
                                 )}
 
@@ -196,11 +197,10 @@ export function PlatformOverview({ onGetStarted }: PlatformOverviewProps = {}) {
                 <div className="mt-16 text-center">
                     <div className="inline-block backdrop-blur-xl bg-slate-900/60 border border-cyan-500/30 rounded-2xl p-8">
                         <h3 className="text-white text-2xl mb-3">
-                            Start with AI Web Builder Today
+                            Start Building Your Website and Go Live Today
                         </h3>
                         <p className="text-slate-300 mb-6 max-w-2xl">
-                            Get started for free and experience the power of AI-driven website creation.
-                            More tools coming soon to revolutionize your entire marketing strategy.
+                            Get started for free and create a website built around your brand. Expand into more tools as your business grows.
                         </p>
                         <Link href="/get-started">
                             <Button

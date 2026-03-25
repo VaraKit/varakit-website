@@ -72,18 +72,18 @@ export function Hero() {
                     <div className="space-y-8 text-center lg:text-left">
                         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-linear-to-r from-cyan-500/10 to-purple-500/10 border border-cyan-500/30 backdrop-blur-sm">
                             <Sparkles className="w-4 h-4 text-cyan-400" />
-                            <span className="text-cyan-300 text-sm">All-in-One AI Solution Platform</span>
+                            <span className="text-cyan-300 text-sm">Built for modern business owners</span>
                         </div>
 
                         <h1 className="text-white mb-6 text-4xl md:text-5xl lg:text-6xl">
-                            Build Your Brand with{" "}
+                            Your Business.{" "}
                             <span className="bg-linear-to-r from-cyan-400 to-purple-500 bg-clip-text text-transparent">
-                                AI-Powered Marketing
+                                Your Brand. Your Control.
                             </span>
                         </h1>
 
                         <p className="text-lg md:text-xl text-slate-300 max-w-xl mx-auto lg:mx-0">
-                            From stunning websites to complete brand management—VaraKit is your intelligent partner for digital success
+                        From websites to full brand growth, VaraKit gives you the tools to build, launch, and manage your business online—without delays, high costs, or relying on anyone else.
                         </p>
 
                         <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
@@ -103,24 +103,24 @@ export function Hero() {
                                 <div className="w-10 h-10 rounded-xl bg-linear-to-br from-cyan-500 to-blue-600 flex items-center justify-center mb-3 shadow-lg mx-auto lg:mx-0">
                                     <Zap className="w-5 h-5 text-white" />
                                 </div>
-                                <h3 className="text-white text-sm font-medium mb-1">Lightning Fast</h3>
-                                <p className="text-slate-400 text-xs">Live in minutes, not weeks</p>
+                                <h3 className="text-white text-sm font-medium mb-1">Built Fast</h3>
+                                <p className="text-slate-400 text-xs">Launch your website in minutes, not weeks.</p>
                             </div>
 
                             <div className="backdrop-blur-xl bg-slate-900/60 border border-purple-500/30 rounded-2xl p-4 hover:border-purple-500/50 transition-colors">
                                 <div className="w-10 h-10 rounded-xl bg-linear-to-br from-purple-500 to-pink-600 flex items-center justify-center mb-3 shadow-lg mx-auto lg:mx-0">
                                     <Sparkles className="w-5 h-5 text-white" />
                                 </div>
-                                <h3 className="text-white text-sm font-medium mb-1">AI-Powered</h3>
-                                <p className="text-slate-400 text-xs">Design & optimize automatically</p>
+                                <h3 className="text-white text-sm font-medium mb-1">Fully Yours</h3>
+                                <p className="text-slate-400 text-xs">Customize everything to match your brand and goals.</p>
                             </div>
 
                             <div className="backdrop-blur-xl bg-slate-900/60 border border-fuchsia-500/30 rounded-2xl p-4 hover:border-fuchsia-500/50 transition-colors">
                                 <div className="w-10 h-10 rounded-xl bg-linear-to-br from-fuchsia-500 to-purple-600 flex items-center justify-center mb-3 shadow-lg mx-auto lg:mx-0">
                                     <Target className="w-5 h-5 text-white" />
                                 </div>
-                                <h3 className="text-white text-sm font-medium mb-1">All-in-One</h3>
-                                <p className="text-slate-400 text-xs">Everything in one place</p>
+                                <h3 className="text-white text-sm font-medium mb-1">No Back & Forth</h3>
+                                <p className="text-slate-400 text-xs">Make changes instantly, creative control completely in your hands.</p>
                             </div>
                         </div>
                     </div>
