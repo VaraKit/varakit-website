@@ -5,36 +5,40 @@ import { Button } from "@/components/ui/button";
 
 const faqs = [
     {
-        question: "How does VaraKit's AI website builder work?",
-        answer: "Simply chat with our AI about your business, goals, and preferences. The AI will ask relevant questions and create a custom website tailored to your needs in real-time. No coding or design experience required!"
+        question: "How does VaraKit's website builder work?",
+        answer: "VaraKit guides you through building your website based on your brand, goals, and vision. You start by filling out your brand card, then shape your site through conversation—making updates and refinements in real time until it's exactly how you want it."
     },
     {
         question: "How long does it take to build a website?",
-        answer: "Most websites are completed in under 10 minutes! The AI works in real-time as you chat, so you'll see your website take shape instantly. You can make adjustments and refinements during the conversation."
+        answer: "Most websites come together in minutes. You can continue refining and customizing your site at any time, so you're never locked into a final version."
     },
     {
         question: "Can I customize my website after it's built?",
-        answer: "Absolutely! You can continue chatting with the AI to make any changes you want. Edit content, adjust colors, change layouts, add new sections—anything you need. You're always in control."
+        answer: "Yes. You have full control over your website at all times. You can update content, adjust layouts, and make changes whenever you need—simply by describing what you want."
     },
     {
         question: "Do I need technical skills to use VaraKit?",
-        answer: "Not at all! VaraKit is designed for everyone. If you can chat, you can build a website. Our AI handles all the technical aspects—you just focus on describing your vision."
+        answer: "No. VaraKit is designed to be intuitive and easy to use. You don't need any coding or technical experience to build and manage your website."
     },
     {
         question: "What's included in the free trial?",
-        answer: "The free trial includes the AI website builder, basic hosting, SSL certificate, and mobile responsiveness. You can create and publish your website at no cost. Premium plans unlock advanced features like custom domains, SEO tools, and analytics."
+        answer: "The free trial gives you access to the Website Builder so you can experience how VaraKit works. You can create your site, explore the platform, and see if it's the right fit before committing."
     },
     {
         question: "Can I use my own domain name?",
-        answer: "Yes! You can connect your existing domain or purchase a new one through VaraKit. Custom domains are available on our paid plans."
+        answer: "Yes. You can connect your existing domain or purchase a new one directly through VaraKit when you're ready to go live."
     },
     {
         question: "What other features are coming to VaraKit?",
-        answer: "We're actively developing automated social media management, advanced SEO tools, integrated CRM, SEM capabilities, branding tools, and reputation management. All designed to be your complete AI-powered marketing platform."
+        answer: "VaraKit is designed as a complete platform for your business. In addition to the Website Builder, upcoming features include tools for social media, SEO, advertising, customer management, and more—all built to work together in one place."
     },
     {
         question: "Is my data secure with VaraKit?",
-        answer: "Security is our top priority. We use enterprise-grade encryption, secure data centers, and follow industry best practices. Your data is always protected and never shared with third parties."
+        answer: "Yes. Your data is securely stored and protected. VaraKit is built with modern security practices to ensure your information and your business are safe."
+    },
+    {
+        question: "Will my website look like everyone else's?",
+        answer: "No. Every website is built around your brand, your content, and your goals. VaraKit is designed to create unique, tailored websites—not generic templates."
     }
 ];
 

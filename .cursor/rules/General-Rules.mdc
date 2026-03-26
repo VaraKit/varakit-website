@@ -1,0 +1,9 @@
+---
+alwaysApply: true
+---
+
+1. Make sure you never create, modify, delete, or move files and folders outside this directory: /Users/marlonsarmiento/Desktop/varakit-website
+
+2.The github repo we are using is https://github.com/VaraKit/varakit-website.git
+
+3. Never automatically git add, git commit, or git push
